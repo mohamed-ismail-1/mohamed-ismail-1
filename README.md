@@ -14,7 +14,11 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+<div align="center">
 
+<img src="./github-banner.png" width="100%" alt="Mohamed Ismail - Java Full Stack Developer"/>
+
+</div>
 
 # Hi there, I'm Mohamed Ismail! 👋
 

@@ -1,62 +1,47 @@
+# 👋 Hi, I'm Mohamed Ismail
 
-<!--
-**mohamed-ismail-1/mohamed-ismail-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<div align="center">
 
-Here are some ideas to get you started:
+\<img src="./Mohamed-Git-Banner.png" width="100%" alt="Mohamed Ismail - Java Full Stack Developer"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<div align="center">
-
-<img src="./Mohamed-Git-Banner.png" width="100%" alt="Mohamed Ismail - Java Full Stack Developer"/>
-
-</div>
-
-# Hi there, I'm Mohamed Ismail! 👋
-
-### Java Full Stack Developer | Spring Boot | React.js
-
-I'm a passionate **Java Full Stack Developer** interested in building scalable, responsive, and user-friendly web applications.
-
-I enjoy developing end-to-end applications, designing REST APIs, managing databases, and solving real-world problems through technology.
-
----
+\</div>
 
 ## 👨‍💻 About Me
 
+I'm a passionate **Java Full Stack Developer and Trainer** interested in building scalable, responsive, and user-friendly web applications.
+
 - 💻 Java Full Stack Developer
-- 🌱 Currently improving my skills in Java, Spring Boot and React.js
-- 🔭 Interested in developing real-world full-stack applications
-- 🗄️ Experienced with relational databases and backend development
-- 🚀 Interested in clean code, scalable architecture and application deployment
+- 🎓 Java Full Stack Technical Trainer
+- 🚀 Interested in building real-world applications
+- 🌱 Continuously learning and exploring new technologies
+- 🔭 Working with Java, Spring Boot and React.js
+- 💡 Passionate about coding, problem-solving and mentoring aspiring developers.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Frontend Development**
+### Frontend Development
 
-HTML5 | CSS3 | JavaScript | Bootstrap | React.js
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,react](https://skillicons.dev/icons?i=html,css,js,bootstrap,react)" />
+\</p>
 
-**Backend Development**
+### Backend Development
 
-Java | Spring Boot | JDBC
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,spring](https://skillicons.dev/icons?i=java,spring)" />
+\</p>
 
-**Database**
+### Database
 
-MySQL | PostgreSQL
+\<p> \<img src="[https://skillicons.dev/icons?i=mysql,postgres](https://skillicons.dev/icons?i=mysql,postgres)" /> \</p>
 
-**Development Tools**
+### Tools & Technologies
 
-Git | GitHub | VS Code | Postman
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
+\</p>
 
 ---
 
@@ -64,56 +49,97 @@ Git | GitHub | VS Code | Postman
 
 ### 🌱 AgriMarket Backend
 
-A Java-based backend project focused on an agricultural web application.
+A backend development project for an agricultural web application.
 
-**Technologies:** Java | Spring Boot | MySQL
+**Technology Stack:**
 
-🔗 Repository: [AgriMarket Backend](https://github.com/mohamed-ismail-1/agrimarket-backend)
+- Java
+- Spring Boot
+- MySQL
 
----
-
-## 📂 My Projects
-
-### 🌐 Public Repositories
-
-Explore my publicly available repositories:
-
-- [AgriMarket Backend](https://github.com/mohamed-ismail-1/agrimarket-backend)
-- [Mohamed Portfolio](https://github.com/mohamed-ismail-1/mohamed-portfolio)
-- [My New Project](https://github.com/mohamed-ismail-1/my-new-project)
-- [Learn Demo](https://github.com/mohamed-ismail-1/learn-demo)
-- [Project](https://github.com/mohamed-ismail-1/project)
-
-### 🔒 Private Projects
-
-I also work on private repositories involving full-stack application development, backend implementation, database integration and real-world project development.
-
-Some project details are kept private due to confidentiality.
+**Repository:** [View AgriMarket Backend](https://github.com/mohamed-ismail-1/agrimarket-backend)
 
 ---
 
-## 📊 GitHub Statistics
+## 📂 Public Projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohamed-ismail-1&show_icons=true&theme=transparent&hide_border=true)
+Here are some of my public repositories:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ismail-1&layout=compact&theme=transparent&hide_border=true)
+| Project                                                                      | Description                      | Technology |
+| ---------------------------------------------------------------------------- | -------------------------------- | ---------- |
+| [AgriMarket Backend](https://github.com/mohamed-ismail-1/agrimarket-backend) | Agricultural application backend | Java       |
+| [Mohamed Portfolio](https://github.com/mohamed-ismail-1/mohamed-portfolio)   | Personal portfolio               | JavaScript |
+| [My New Project](https://github.com/mohamed-ismail-1/my-new-project)         | Project development              | JavaScript |
+| [Learn Demo](https://github.com/mohamed-ismail-1/learn-demo)                 | Learning and practice            | JavaScript |
+| [Project](https://github.com/mohamed-ismail-1/project)                       | Hosting project                  | HTML       |
 
----
-
-## 📈 Contribution Activity
-
-![GitHub Streak](https://streak-stats.demolab.com?user=mohamed-ismail-1&theme=transparent&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/mohamed-ismail-1
-- LinkedIn: Add your LinkedIn profile URL
-- Email: Add your professional email
+[Explore All My Repositories](https://github.com/mohamed-ismail-1?tab=repositories)
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+## 🔒 Private Project Experience
 
-*Always learning, building and improving.*
+I also work on private repositories involving real-world application development.
+
+My development experience includes:
+
+- Full Stack Web Application Development
+- REST API Development and Integration
+- Backend Business Logic Implementation
+- Database Design and Integration
+- Frontend and Backend Integration
+- Application Maintenance and Improvements
+
+*Some project source codes and details are maintained in private repositories due to confidentiality.*
+
+---
+
+## 📊 GitHub Contributions & Statistics
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=mohamed-ismail-1&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mohamed-ismail-1\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="49%" />
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ismail-1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ismail-1\&layout=compact\&theme=tokyonight\&hide_border=true)" width="49%" />
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=mohamed-ismail-1&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mohamed-ismail-1\&theme=tokyonight\&hide_border=true)" width="70%" />
+
+\</div>
+
+### 📈 Contribution Activity
+
+
+
+---
+
+## 📫 Contact Information
+
+\<div align="center">
+
+\<a href="[https://github.com/mohamed-ismail-1](https://github.com/mohamed-ismail-1)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<a href="YOUR_LINKEDIN_URL">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<a href="mailto\:YOUR_EMAIL">
+\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💻 Code | Learn | Build | Grow
+
+**Thanks for visiting my GitHub profile!**
+
+⭐ Always learning. Always building. Always improving.
+
+\</div>

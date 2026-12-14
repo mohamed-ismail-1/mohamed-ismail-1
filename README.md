@@ -33,29 +33,31 @@ Alongside development, I enjoy teaching programming concepts, mentoring aspiring
 
 ## 🛠️ Technical Skills
 
-### Frontend Development
+### 🎨 Frontend Development
 
-<p>
-<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,react](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,react)" />
-</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,react" />
+</div>
 
-### Backend Development
+### ⚙️ Backend Development
 
-<p>
-<img src="[https://skillicons.dev/icons?i=java,spring](https://skillicons.dev/icons?i=java,spring)" />
-</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring" />
+</div>
 
-### Database Management
+### 🗄️ Database Management
 
-<p>
-<img src="[https://skillicons.dev/icons?i=mysql,postgres](https://skillicons.dev/icons?i=mysql,postgres)" />
-</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</div>
 
-### Development Tools
+### 🔧 Development Tools
 
-<p>
-<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
-</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</div>
+
+---
 
 **Core Areas:** Full Stack Development | REST API Development | Database Integration | Responsive Web Design | Application Development | Technical Training
 
@@ -137,21 +139,42 @@ In addition to my public repositories, I have experience working on private and 
 
 <div align="center">
 
-### GitHub Overview
+### 📈 GitHub Overview
 
-<img src="[https://github-readme-stats.vercel.app/api?username=mohamed-ismail-1&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mohamed-ismail-1\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="49%" />
+<img
+  src="https://github-readme-stats.vercel.app/api?username=mohamed-ismail-1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+  width="49%"
+  alt="GitHub Statistics"
+/>
 
-<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ismail-1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ismail-1\&layout=compact\&theme=tokyonight\&hide_border=true)" width="49%" />
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-ismail-1&layout=compact&theme=tokyonight&hide_border=true"
+  width="49%"
+  alt="Most Used Languages"
+/>
 
-### Contribution Streak
+<br/><br/>
 
-<img src="[https://streak-stats.demolab.com?user=mohamed-ismail-1&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mohamed-ismail-1\&theme=tokyonight\&hide_border=true)" width="70%" />
+### 🔥 Contribution Streak
 
-### Contribution Activity
+<img
+  src="https://streak-stats.demolab.com/?user=mohamed-ismail-1&theme=tokyonight&hide_border=true"
+  width="70%"
+  alt="GitHub Contribution Streak"
+/>
 
-<img src="[https://github-readme-activity-graph.vercel.app/graph?username=mohamed-ismail-1&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=mohamed-ismail-1\&theme=tokyo-night\&hide_border=true)" width="100%" />
+<br/><br/>
+
+### 📅 Contribution Activity
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed-ismail-1&theme=tokyo-night&hide_border=true"
+  width="100%"
+  alt="GitHub Contribution Activity"
+/>
 
 </div>
+
 
 ---
 

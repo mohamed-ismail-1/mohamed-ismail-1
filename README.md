@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-<img src="./github-banner.png" width="100%" alt="Mohamed Ismail - Java Full Stack Developer"/>
+<img src="./Mohamed-Git-Banner.png" width="100%" alt="Mohamed Ismail - Java Full Stack Developer"/>
 
 </div>
 

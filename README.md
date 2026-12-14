@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Mohamed Ismail
 
-\<div align="center">
+<div align="center">
 
-\<img src="./Mohamed-Git-Banner.png" width="100%" alt="Mohamed Ismail - Java Full Stack Developer"/>
+<img src="./Mohamed-Git-Banner.png" width="100%" alt="Mohamed Ismail - Java Full Stack Developer"/>
 
-\</div>
+</div>
 
 ## 👨‍💻 About Me
 
